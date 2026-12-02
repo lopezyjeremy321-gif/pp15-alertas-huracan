@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SIMULACRO / DEMO. Boletín ficticio en formato CAP 1.2. No lo emitió ninguna autoridad. Huracán «EJEMPLO» inventado. -->
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>DEMO-EJEMPLO-003</identifier>
+  <sender>escenario@alerta-caribe.invalid</sender>
+  <sent>2027-08-21T03:00:00-04:00</sent>
+  <status>Exercise</status>
+  <msgType>Update</msgType>
+  <scope>Public</scope>
+  <references>escenario@alerta-caribe.invalid,DEMO-EJEMPLO-002,2027-08-20T15:00:00-04:00</references>
+  <info>
+    <language>es-DO</language>
+    <category>Met</category>
+    <event>Hurricane Warning</event>
+    <urgency>Immediate</urgency>
+    <severity>Extreme</severity>
+    <certainty>Likely</certainty>
+    <senderName>SIMULACRO · Escenario de demostración (no es una autoridad)</senderName>
+    <headline>Aviso de huracán (simulacro) por el huracán ficticio EJEMPLO</headline>
+    <description>El huracán ficticio EJEMPLO, categoría 1, está a 150 km al este-sureste de Punta Cana con vientos de 140 km/h y se mueve al oeste-noroeste a 17 km/h.</description>
+    <area>
+      <areaDesc>La Altagracia; Samaná; Santo Domingo; Distrito Nacional</areaDesc>
+      <geocode><valueName>PROVINCIA</valueName><value>LA</value></geocode>
+      <geocode><valueName>PROVINCIA</valueName><value>SM</value></geocode>
+      <geocode><valueName>PROVINCIA</valueName><value>SD</value></geocode>
+      <geocode><valueName>PROVINCIA</valueName><value>DN</value></geocode>
+    </area>
+  </info>
+</alert>

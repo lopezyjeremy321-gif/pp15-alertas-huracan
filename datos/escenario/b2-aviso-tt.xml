@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SIMULACRO / DEMO. Boletín ficticio en formato CAP 1.2. No lo emitió ninguna autoridad. Tormenta «EJEMPLO» inventada. -->
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>DEMO-EJEMPLO-002</identifier>
+  <sender>escenario@alerta-caribe.invalid</sender>
+  <sent>2027-08-20T15:00:00-04:00</sent>
+  <status>Exercise</status>
+  <msgType>Update</msgType>
+  <scope>Public</scope>
+  <references>escenario@alerta-caribe.invalid,DEMO-EJEMPLO-001,2027-08-20T09:00:00-04:00</references>
+  <info>
+    <language>es-DO</language>
+    <category>Met</category>
+    <event>Tropical Storm Warning</event>
+    <urgency>Expected</urgency>
+    <severity>Severe</severity>
+    <certainty>Likely</certainty>
+    <senderName>SIMULACRO · Escenario de demostración (no es una autoridad)</senderName>
+    <headline>Aviso de tormenta tropical (simulacro) por la tormenta ficticia EJEMPLO</headline>
+    <description>La tormenta ficticia EJEMPLO está a 300 km al este-sureste de Punta Cana con vientos de 100 km/h y se mueve al oeste-noroeste a 18 km/h.</description>
+    <area>
+      <areaDesc>La Altagracia; Samaná; Puerto Plata</areaDesc>
+      <geocode><valueName>PROVINCIA</valueName><value>LA</value></geocode>
+      <geocode><valueName>PROVINCIA</valueName><value>SM</value></geocode>
+      <geocode><valueName>PROVINCIA</valueName><value>PP</value></geocode>
+    </area>
+  </info>
+</alert>

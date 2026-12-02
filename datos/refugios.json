@@ -1,0 +1,14 @@
+{
+ "aviso": "DATOS FICTICIOS (demo). Ningún refugio de esta lista existe; las coordenadas solo ubican el punto en la provincia. Los refugios oficiales los publica el COE.",
+ "necesidades_posibles": ["agua", "medicinas", "alimentos", "colchonetas", "electricidad"],
+ "refugios": [
+  {"id": "R1", "nombre": "Escuela Los Almendros (demo)", "provincia": "LA", "lon": -68.71, "lat": 18.62, "capacidad": 180, "ocupacion": 0, "necesidades": [], "abierto": true},
+  {"id": "R2", "nombre": "Polideportivo Bávaro Norte (demo)", "provincia": "LA", "lon": -68.43, "lat": 18.68, "capacidad": 320, "ocupacion": 0, "necesidades": [], "abierto": true},
+  {"id": "R3", "nombre": "Liceo Bahía Serena (demo)", "provincia": "SM", "lon": -69.33, "lat": 19.21, "capacidad": 150, "ocupacion": 0, "necesidades": [], "abierto": true},
+  {"id": "R4", "nombre": "Club Barrio La Loma (demo)", "provincia": "SM", "lon": -69.53, "lat": 19.30, "capacidad": 90, "ocupacion": 0, "necesidades": [], "abierto": false},
+  {"id": "R5", "nombre": "Escuela Malecón Alto (demo)", "provincia": "PP", "lon": -70.69, "lat": 19.79, "capacidad": 200, "ocupacion": 0, "necesidades": [], "abierto": true},
+  {"id": "R6", "nombre": "Centro Comunal Las Palmas (demo)", "provincia": "SD", "lon": -69.85, "lat": 18.50, "capacidad": 260, "ocupacion": 0, "necesidades": [], "abierto": true},
+  {"id": "R7", "nombre": "Politécnico Ribera Este (demo)", "provincia": "SD", "lon": -69.61, "lat": 18.46, "capacidad": 140, "ocupacion": 0, "necesidades": [], "abierto": true},
+  {"id": "R8", "nombre": "Pabellón Ciudad Nueva (demo)", "provincia": "DN", "lon": -69.95, "lat": 18.47, "capacidad": 240, "ocupacion": 0, "necesidades": [], "abierto": true}
+ ]
+}

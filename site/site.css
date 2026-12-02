@@ -1,0 +1,81 @@
+/* PP15 · Alertas de huracán con aprobación humana (DEMO). Identidad «parte meteorológico»: noche de tormenta, naranja de aviso,
+   cinta amarilla de simulacro. Tokens en 3 capas. */
+@font-face{font-family:"Saira Condensed";font-weight:700;font-display:swap;src:url(/fonts/SairaCondensed-700.woff2) format("woff2")}
+@font-face{font-family:"Mulish";font-weight:400;font-display:swap;src:url(/fonts/Mulish-400.woff2) format("woff2")}
+@font-face{font-family:"Mulish";font-weight:700;font-display:swap;src:url(/fonts/Mulish-700.woff2) format("woff2")}
+@font-face{font-family:"Spline Sans Mono";font-weight:400;font-display:swap;src:url(/fonts/SplineSansMono-400.woff2) format("woff2")}
+/* Capa 1 · primitivos */
+:root{--paper-50:#f6f5f1;--paper-0:#ffffff;--paper-100:#ebe9e2;--line-300:#c9c6bc;--ink-950:#14181f;--ink-600:#4a5260;
+--storm-950:#0b1526;--storm-900:#12213a;--storm-700:#2a3f63;--storm-text:#eef2f8;--storm-muted:#bfcbdc;--warn-400:#ff8a3d;--tape-300:#ffd23f;
+--blue-700:#1d4f91;--blue-300:#8fb8ff;--red-700:#a61b1b;--red-300:#ff9d9d;--green-700:#1f6b3a;--green-300:#7fd99a;--amber-800:#8a4b00;--amber-300:#ffc46b;
+--night-950:#0c1118;--night-900:#141b25;--night-800:#1c2531;--night-600:#3a4656;
+/* Capa 2 · semántica */
+--bg:var(--paper-50);--surface:var(--paper-0);--surface-2:var(--paper-100);--line:var(--line-300);--text:var(--ink-950);--muted:var(--ink-600);
+--link:var(--blue-700);--focus:var(--blue-700);--danger:var(--red-700);--ok:var(--green-700);--caution:var(--amber-800);
+--hero-bg:var(--storm-950);--hero-card:var(--storm-900);--hero-line:var(--storm-700);--hero-text:var(--storm-text);--hero-muted:var(--storm-muted);--hero-accent:var(--warn-400);
+--tape:var(--tape-300);--tape-text:var(--ink-950);--land:#2a3f63;--land-2:#1d2d4a;
+/* Capa 3 · componentes */
+--radius:10px;--wrap:1160px;--btn-bg:var(--storm-950);--btn-text:var(--storm-text);--btn-hot-bg:var(--warn-400);--btn-hot-text:var(--storm-950)}
+@media (prefers-color-scheme:dark){:root{--bg:var(--night-950);--surface:var(--night-900);--surface-2:var(--night-800);--line:var(--night-600);--text:#e9eef5;--muted:#b9c3d0;
+--link:var(--blue-300);--focus:var(--tape-300);--danger:var(--red-300);--ok:var(--green-300);--caution:var(--amber-300);--hero-bg:#070d18;--btn-bg:var(--blue-300);--btn-text:var(--night-950)}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Mulish",system-ui,sans-serif}
+a{color:var(--link)}h1,h2,h3{font-family:"Saira Condensed","Mulish",sans-serif;font-weight:700;line-height:1.05;margin:0 0 .45em;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}h3{font-size:1.35rem}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:44px;z-index:9;background:var(--surface);color:var(--text);padding:10px 14px;border-radius:8px}
+.mono,.tag,code,.k,.log td{font-family:"Spline Sans Mono",monospace}
+.hallmark .cinta{margin:0;background:var(--tape);color:var(--tape-text);font-weight:700;text-align:center;padding:7px 16px;font-size:.92rem;border-bottom:3px solid var(--tape-text)}
+.hallmark .cinta a{color:var(--tape-text)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}section{padding:40px 0;border-top:1px solid var(--line)}.lead{max-width:72ch;color:var(--muted)}
+/* Hallmark: lectura real del NHC + compuerta de aprobación + isla con refugios de la demo */
+.hallmark{background:var(--hero-bg);color:var(--hero-text)}.hallmark a{color:var(--hero-text)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:var(--wrap);margin:0 auto;padding:20px 16px 0}.tag{font-size:.85rem;color:var(--hero-muted)}
+.hero{max-width:var(--wrap);margin:0 auto;padding:22px 16px 40px;display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:start}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4rem);max-width:18ch}.hero p{color:var(--hero-muted);max-width:62ch}
+.acciones{display:flex;flex-wrap:wrap;gap:10px}
+.parte{background:var(--hero-card);border:1px solid var(--hero-line);border-radius:var(--radius);padding:16px;display:grid;gap:12px}
+.parte h2{font-size:1.25rem;color:var(--hero-accent);margin:0}.parte dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:.92rem}
+.parte dt{color:var(--hero-muted)}.parte dd{margin:0;font-weight:700}.grande{font:700 2.6rem/1 "Saira Condensed",sans-serif;color:var(--hero-accent)}
+.isla{width:100%;height:auto;display:block}.isla .rd{fill:var(--land);stroke:var(--hero-muted);stroke-width:.8}.isla .ht{fill:var(--land-2);stroke:var(--hero-line);stroke-width:.6}
+.isla circle{stroke:var(--hero-bg);stroke-width:2}.isla .disponible{fill:var(--green-300)}.isla .casi_lleno{fill:var(--amber-300)}.isla .lleno{fill:var(--red-300)}.isla .cerrado{fill:var(--storm-muted)}
+.isla text{fill:var(--hero-text);font:600 11px "Mulish",sans-serif}
+.leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.82rem;color:var(--hero-muted);list-style:none;padding:0;margin:0}
+.leyenda li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--storm-muted)}
+.leyenda .disponible::before{background:var(--green-300)}.leyenda .casi_lleno::before{background:var(--amber-300)}.leyenda .lleno::before{background:var(--red-300)}
+.cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:11px 16px;border-radius:8px;border:2px solid transparent;font:700 1rem "Mulish",sans-serif;cursor:pointer}
+.hallmark .cta{background:var(--btn-hot-bg);color:var(--btn-hot-text)}.cta.sec,.hallmark .cta.sec{background:transparent;color:inherit;border-color:currentColor}
+.cta:disabled{opacity:.55;cursor:not-allowed}
+/* Consola */
+.consola{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}.paso{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.paso>h3 span{font-family:"Spline Sans Mono",monospace;color:var(--muted);font-size:1rem;margin-right:8px}
+.fila{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end}.fila label{display:grid;gap:4px;font-weight:700;min-width:min(200px,100%);flex:1}
+input,select,textarea{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--muted);border-radius:8px;padding:8px 10px;width:100%}
+textarea{min-height:150px;font-size:.95rem}
+.boletin{border-left:5px solid var(--caution);padding:8px 14px;background:var(--surface-2);margin-top:12px}.boletin p{margin:.3em 0}
+.k{font-size:.85rem;color:var(--muted)}
+.borradores{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}@media (max-width:980px){.borradores{grid-template-columns:1fr}}
+.borrador{border:1px solid var(--line);border-radius:var(--radius);padding:12px;display:grid;gap:8px;background:var(--bg)}
+.borrador h4{margin:0;font-size:1rem}.nota-ht{color:var(--caution);font-weight:700;font-size:.88rem;margin:0}
+.estado{font-weight:700;margin:0}.estado.bloq{color:var(--danger)}.estado.ok{color:var(--ok)}
+.botones{display:flex;flex-wrap:wrap;gap:8px}.botones .cta{padding:8px 12px;font-size:.92rem}
+.salida>div{min-width:0}.salida{display:grid;grid-template-columns:1fr 1.3fr;gap:14px}@media (max-width:900px){.salida{grid-template-columns:1fr}}
+.tabla-scroll{overflow-x:auto;max-height:340px;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--surface-2)}
+.crono{font:700 1.6rem "Saira Condensed",sans-serif}
+/* Tablero */
+.tablero-top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;justify-content:space-between}
+.red{font-weight:700;padding:4px 10px;border-radius:999px;border:2px solid currentColor}.red.off{color:var(--danger)}.red.on{color:var(--ok)}
+.refugios{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.ref{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;display:grid;gap:6px;align-content:start}.ref p{margin:0}
+.ref h3{font-family:"Mulish",sans-serif;text-transform:none;font-size:1.02rem;margin:0}
+.ref meter{width:100%;height:14px}.ref .est{font-weight:700}.ref .est.lleno{color:var(--danger)}.ref .est.casi_lleno{color:var(--caution)}.ref .est.disponible{color:var(--ok)}
+.ref fieldset{border:1px dashed var(--line);border-radius:8px;padding:8px;margin:0}.ref legend{font-size:.85rem;font-weight:700}
+.chk{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.9rem}.chk label{display:flex;gap:4px;align-items:center}.chk input{width:24px;height:24px;margin:0}
+.pasos{padding-left:22px}.pasos li{margin-bottom:8px;max-width:76ch}
+.no{list-style:none;padding:0}.no li{padding-left:28px;position:relative;margin:8px 0;max-width:76ch}.no li::before{content:"✕";position:absolute;left:4px;color:var(--danger);font-weight:700}
+.aviso{border-left:4px solid var(--caution);background:var(--surface);padding:10px 14px;max-width:80ch}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;list-style:none;padding:0}
+.cifras li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}.cifras b{display:block;font:700 2rem "Saira Condensed",sans-serif}
+footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

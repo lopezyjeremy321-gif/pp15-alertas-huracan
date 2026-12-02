@@ -1,0 +1,86 @@
+{
+ "boletines": 4,
+ "borradores": 12,
+ "pasos": [
+  {
+   "boletin": "DEMO-EJEMPLO-001",
+   "nivel": "vigilancia_tt",
+   "provincias": [
+    "LA",
+    "SM"
+   ],
+   "envios_simulados": 6,
+   "ms": 0.55,
+   "refugios_anunciados": [
+    "R1",
+    "R2",
+    "R3"
+   ]
+  },
+  {
+   "boletin": "DEMO-EJEMPLO-002",
+   "nivel": "aviso_tt",
+   "provincias": [
+    "LA",
+    "SM",
+    "PP"
+   ],
+   "envios_simulados": 9,
+   "ms": 0.34,
+   "refugios_anunciados": [
+    "R1",
+    "R2",
+    "R3",
+    "R5"
+   ]
+  },
+  {
+   "boletin": "DEMO-EJEMPLO-003",
+   "nivel": "aviso_h",
+   "provincias": [
+    "LA",
+    "SM",
+    "SD",
+    "DN"
+   ],
+   "envios_simulados": 12,
+   "ms": 0.3,
+   "refugios_anunciados": [
+    "R1",
+    "R3",
+    "R6",
+    "R7",
+    "R8"
+   ]
+  },
+  {
+   "boletin": "DEMO-EJEMPLO-004",
+   "nivel": "cese",
+   "provincias": [
+    "LA",
+    "SM",
+    "PP",
+    "SD",
+    "DN"
+   ],
+   "envios_simulados": 15,
+   "ms": 0.28,
+   "refugios_anunciados": [
+    "R1",
+    "R3",
+    "R5",
+    "R6",
+    "R7",
+    "R8"
+   ]
+  }
+ ],
+ "envios_simulados_total": 42,
+ "intentos_sin_aprobacion_bloqueados": 12,
+ "envio_tras_edicion_bloqueado": true,
+ "envios_sin_aprobacion": 0,
+ "registro_eventos": 50,
+ "cadena_hash_integra": true,
+ "todos_los_numeros_de_prueba": true,
+ "max_ms_boletin_a_envio": 0.55
+}

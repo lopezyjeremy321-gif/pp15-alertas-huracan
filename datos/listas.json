@@ -1,0 +1,17 @@
+{
+ "aviso": "Solo números de prueba del rango ficticio 555-0100 a 555-0199 del plan de numeración norteamericano (809). Ninguno pertenece a una persona. No hay ningún proveedor real de WhatsApp, SMS ni Telegram conectado.",
+ "provincias": {
+  "LA": {"es": "La Altagracia", "en": "La Altagracia", "ht": "La Altagracia"},
+  "SM": {"es": "Samaná", "en": "Samaná", "ht": "Samaná"},
+  "PP": {"es": "Puerto Plata", "en": "Puerto Plata", "ht": "Puerto Plata"},
+  "SD": {"es": "Santo Domingo", "en": "Santo Domingo", "ht": "Santo Domingo"},
+  "DN": {"es": "Distrito Nacional", "en": "National District", "ht": "Distri Nasyonal"}
+ },
+ "listas": {
+  "LA": [{"num": "+18095550101", "canal": "whatsapp", "idioma": "es"}, {"num": "+18095550102", "canal": "sms", "idioma": "en"}, {"num": "+18095550103", "canal": "telegram", "idioma": "ht"}],
+  "SM": [{"num": "+18095550111", "canal": "whatsapp", "idioma": "es"}, {"num": "+18095550112", "canal": "sms", "idioma": "es"}, {"num": "+18095550113", "canal": "whatsapp", "idioma": "en"}],
+  "PP": [{"num": "+18095550121", "canal": "sms", "idioma": "es"}, {"num": "+18095550122", "canal": "whatsapp", "idioma": "ht"}, {"num": "+18095550123", "canal": "telegram", "idioma": "en"}],
+  "SD": [{"num": "+18095550131", "canal": "whatsapp", "idioma": "es"}, {"num": "+18095550132", "canal": "sms", "idioma": "ht"}, {"num": "+18095550133", "canal": "sms", "idioma": "es"}],
+  "DN": [{"num": "+18095550141", "canal": "whatsapp", "idioma": "es"}, {"num": "+18095550142", "canal": "telegram", "idioma": "en"}, {"num": "+18095550143", "canal": "sms", "idioma": "es"}]
+ }
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SIMULACRO / DEMO. Boletín ficticio en formato CAP 1.2. No lo emitió ninguna autoridad. Huracán «EJEMPLO» inventado. -->
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>DEMO-EJEMPLO-004</identifier>
+  <sender>escenario@alerta-caribe.invalid</sender>
+  <sent>2027-08-22T11:00:00-04:00</sent>
+  <status>Exercise</status>
+  <msgType>Cancel</msgType>
+  <scope>Public</scope>
+  <references>escenario@alerta-caribe.invalid,DEMO-EJEMPLO-003,2027-08-21T03:00:00-04:00</references>
+  <info>
+    <language>es-DO</language>
+    <category>Met</category>
+    <event>All Clear</event>
+    <urgency>Past</urgency>
+    <severity>Minor</severity>
+    <certainty>Observed</certainty>
+    <senderName>SIMULACRO · Escenario de demostración (no es una autoridad)</senderName>
+    <headline>Fin de los avisos (simulacro): el huracán ficticio EJEMPLO se aleja</headline>
+    <description>El huracán ficticio EJEMPLO se aleja hacia el noroeste. Se levantan los avisos del escenario de demostración.</description>
+    <area>
+      <areaDesc>La Altagracia; Samaná; Puerto Plata; Santo Domingo; Distrito Nacional</areaDesc>
+      <geocode><valueName>PROVINCIA</valueName><value>LA</value></geocode>
+      <geocode><valueName>PROVINCIA</valueName><value>SM</value></geocode>
+      <geocode><valueName>PROVINCIA</valueName><value>PP</value></geocode>
+      <geocode><valueName>PROVINCIA</valueName><value>SD</value></geocode>
+      <geocode><valueName>PROVINCIA</valueName><value>DN</value></geocode>
+    </area>
+  </info>
+</alert>

@@ -1,0 +1,50 @@
+{
+ "axe": {
+  "/hurricane-alerts/ light": [],
+  "/es/alertas-huracan/ light": [],
+  "/hurricane-alerts/ dark": [],
+  "/es/alertas-huracan/ dark": []
+ },
+ "movil_sin_scroll_horizontal /hurricane-alerts/": true,
+ "movil_sin_scroll_horizontal /es/alertas-huracan/": true,
+ "pasos": {
+  "sin_aprobacion": {
+   "estado": "Bloqueado: sin aprobación",
+   "filas_bandeja": 0
+  },
+  "rol_redactor": {
+   "estado": "Bloqueado: sin aprobación",
+   "filas_bandeja": 0
+  },
+  "editado_tras_aprobar": {
+   "estado": "Bloqueado: el texto cambió después de aprobarse; apruébelo de nuevo",
+   "filas_bandeja": 0
+  },
+  "aprobado": {
+   "estado": "Enviado (simulado) a 7 números de prueba",
+   "filas_bandeja": 7
+  }
+ },
+ "crono": "0.5 s",
+ "total_bandeja": 19,
+ "esperado_total": 19,
+ "registro": 13,
+ "audio": true,
+ "tablero": {
+  "editables_visor": 0,
+  "editables_r5": 1,
+  "mapa_r5": "lleno",
+  "excede": "Escuela Malecón Alto (demo): la ocupación supera la capacidad"
+ },
+ "offline": {
+  "titulo": "Bot de alertas de huracán con aprobación humana + tablero de refugios (DEMO)",
+  "h1": "NINGUNA ALERTA SALE SIN LA FIRMA DE UNA PERSONA",
+  "red": "Sin conexión · 0 cambios en cola",
+  "r5_persistente": "Escuela Malecón Alto (demo)\n\nR5 · Puerto Plata\n\nLleno · Ocupación: 200 / 200\n\nNecesidades: ninguna",
+  "tras_guardar": "Sin conexión · 1 cambios en cola",
+  "otra_pagina_en": "NO ALERT LEAVES WITHOUT A HUMAN SIGNATURE",
+  "al_volver": "En línea · 0 cambios en cola"
+ },
+ "errores_js": [],
+ "axe_total": 0
+}
