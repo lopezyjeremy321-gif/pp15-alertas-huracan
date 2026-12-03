@@ -1,0 +1,13 @@
+# Hurricane alert bot demo with human approval
+
+> Demo, not operational: a drill CAP bulletin becomes a plain-language alert in Spanish, English and Haitian Creole, sent (simulated) only after approval.
+
+## Pages
+- [Hurricane alert bot demo with human approval](https://pp15-alertas-huracan.vercel.app/hurricane-alerts/): Demo, not operational: a drill CAP bulletin becomes a plain-language alert in Spanish, English and Haitian Creole, sent (simulated) only after approval.
+- [Bot de alertas de huracán con aprobación humana (demo)](https://pp15-alertas-huracan.vercel.app/es/alertas-huracan/): Demo, no operativa: un boletín CAP de simulacro pasa a aviso en lenguaje sencillo en español, inglés y criollo haitiano, enviado (simulado) tras aprobarse.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->
