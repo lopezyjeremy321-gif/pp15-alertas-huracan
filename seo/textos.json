@@ -1,0 +1,20 @@
+{
+  "/hurricane-alerts/": {
+    "title": "Hurricane alert bot demo with human approval",
+    "description": "Demo, not operational: a drill CAP bulletin becomes a plain-language alert in Spanish, English and Haitian Creole, sent (simulated) only after approval."
+  },
+  "/": {
+    "title": "Hurricane alert bot demo with human approval",
+    "description": "Demo, not operational: a drill CAP bulletin becomes a plain-language alert in Spanish, English and Haitian Creole, sent (simulated) only after approval.",
+    "canonical": "https://pp15-alertas-huracan.vercel.app/hurricane-alerts/"
+  },
+  "/es/alertas-huracan/": {
+    "title": "Bot de alertas de huracán con aprobación humana (demo)",
+    "description": "Demo, no operativa: un boletín CAP de simulacro pasa a aviso en lenguaje sencillo en español, inglés y criollo haitiano, enviado (simulado) tras aprobarse."
+  },
+  "/es/": {
+    "title": "Bot de alertas de huracán con aprobación humana (demo)",
+    "description": "Demo, no operativa: un boletín CAP de simulacro pasa a aviso en lenguaje sencillo en español, inglés y criollo haitiano, enviado (simulado) tras aprobarse.",
+    "canonical": "https://pp15-alertas-huracan.vercel.app/es/alertas-huracan/"
+  }
+}
