@@ -1,0 +1,22 @@
+{
+ "nodos": [
+  {
+   "@type": "Service",
+   "name": "Hurricane alert bot with human approval",
+   "description": "Demo, not operational: a drill CAP bulletin becomes alerts in Spanish, English and Haitian Creole, sent (simulated) after approval. Try the console.",
+   "url": "https://pp15-alertas-huracan.vercel.app/",
+   "serviceType": "Hurricane alert bot with human approval",
+   "areaServed": "Remote"
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "Hurricane alert bot with human approval (demo code)",
+   "codeRepository": "https://github.com/lopezyjeremy321-gif/pp15-alertas-huracan",
+   "url": "https://pp15-alertas-huracan.vercel.app/",
+   "description": "Public source code of the demo shown on this page."
+  }
+ ],
+ "rutas": [
+  "/"
+ ]
+}
