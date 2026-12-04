@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "Does this hurricane alert bot send real alerts to people's phones?", "a": "No. It is a demo, not an operational system: sending is simulated, only to the fictitious 809-555-01xx test range, and no WhatsApp, SMS or Telegram provider is connected. For official information, check COE, INDOMET and the NHC."},
+    {"q": "Can an alert go out if nobody approves it or if the text is edited after approval?", "a": "No. The code refuses any send without approval, from an unauthorized role, or when the text changed after approval. In the fictitious scenario, 12 of 12 send attempts without approval were blocked."},
+    {"q": "Who is allowed to approve a hurricane alert in the operator console?", "a": "Only the crisis-manager and authorized-operator roles. Each approval stores who approved, when, and the SHA-256 of the exact text, and the audit log shows who did what."},
+    {"q": "Which languages does it write hurricane alerts in, and is the Haitian Creole ready to use?", "a": "Spanish, English and Haitian Creole, from deterministic templates with no machine translation of free text. The Haitian Creole version needs review by a native speaker before any real use."},
+    {"q": "Does the shelter board still work without an internet connection?", "a": "Yes, the page still opens without a connection thanks to a service worker, and updates are stored locally and queued. In the demo, changes stay in that browser."},
+    {"q": "Can it process a real NHC or INDOMET bulletin, or can my resort get a private version?", "a": "Not today. The demo only accepts CAP bulletins with status Exercise or Test and rejects Actual. A private version for resorts and free-trade zones would only be built after five interviews confirm the problem."}
+  ],
+  "/es/": [
+    {"q": "¿El bot de alertas de huracán envía avisos reales a los teléfonos de la gente?", "a": "No. Es una demo, no un sistema en operación: el envío es simulado, solo al rango ficticio 809-555-01xx, y no hay conectado ningún proveedor de WhatsApp, SMS ni Telegram. Para información oficial, consulte el COE, el INDOMET y el NHC."},
+    {"q": "¿Puede salir una alerta si nadie la aprueba o si se edita el texto después de aprobarlo?", "a": "No. El código rechaza cualquier envío sin aprobación, con un rol no autorizado o si el texto cambió después de aprobarse. En el escenario ficticio se bloquearon 12 de 12 intentos de envío sin aprobación."},
+    {"q": "¿Quién puede aprobar una alerta de huracán en la consola del operador?", "a": "Solo los roles de gerente de crisis y operador autorizado. Cada aprobación guarda quién aprobó, cuándo y el SHA-256 del texto exacto, y el registro muestra quién hizo qué."},
+    {"q": "¿En qué idiomas redacta las alertas de huracán y el criollo haitiano ya se puede usar?", "a": "En español, inglés y criollo haitiano, con plantillas deterministas y sin traducción automática de texto libre. La versión en criollo haitiano necesita la revisión de un hablante nativo antes de cualquier uso real."},
+    {"q": "¿El tablero de refugios funciona sin conexión a internet?", "a": "Sí, la página abre sin conexión gracias a un service worker, y los cambios se guardan en el dispositivo y quedan en cola. En la demo, los cambios se quedan en ese navegador."},
+    {"q": "¿Puede procesar un boletín real del NHC o del INDOMET, o puede mi resort tener una versión privada?", "a": "Hoy no. La demo solo acepta boletines CAP con estado Exercise o Test y rechaza Actual. Una versión privada para resorts y zonas francas solo se construiría después de que cinco entrevistas confirmen el problema."}
+  ]
+}
