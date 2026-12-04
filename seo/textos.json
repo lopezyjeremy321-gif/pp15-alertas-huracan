@@ -1,20 +1,20 @@
 {
   "/hurricane-alerts/": {
-    "title": "Hurricane alert bot demo with human approval",
-    "description": "Demo, not operational: a drill CAP bulletin becomes a plain-language alert in Spanish, English and Haitian Creole, sent (simulated) only after approval."
+    "title": "Hurricane alert bot with human approval | Jeiperd",
+    "description": "Demo, not operational: a drill CAP bulletin becomes alerts in Spanish, English and Haitian Creole, sent (simulated) after approval. Try the console."
   },
   "/": {
-    "title": "Hurricane alert bot demo with human approval",
-    "description": "Demo, not operational: a drill CAP bulletin becomes a plain-language alert in Spanish, English and Haitian Creole, sent (simulated) only after approval.",
+    "title": "Hurricane alert bot with human approval | Jeiperd",
+    "description": "Demo, not operational: a drill CAP bulletin becomes alerts in Spanish, English and Haitian Creole, sent (simulated) after approval. Try the console.",
     "canonical": "https://pp15-alertas-huracan.vercel.app/hurricane-alerts/"
   },
   "/es/alertas-huracan/": {
-    "title": "Bot de alertas de huracán con aprobación humana (demo)",
-    "description": "Demo, no operativa: un boletín CAP de simulacro pasa a aviso en lenguaje sencillo en español, inglés y criollo haitiano, enviado (simulado) tras aprobarse."
+    "title": "Bot de alertas de huracán con aprobación | Jeiperd",
+    "description": "Demo no operativa: un boletín CAP de simulacro pasa a avisos en español, inglés y criollo haitiano, enviados (simulado) tras aprobarse. Pruebe la consola."
   },
   "/es/": {
-    "title": "Bot de alertas de huracán con aprobación humana (demo)",
-    "description": "Demo, no operativa: un boletín CAP de simulacro pasa a aviso en lenguaje sencillo en español, inglés y criollo haitiano, enviado (simulado) tras aprobarse.",
+    "title": "Bot de alertas de huracán con aprobación | Jeiperd",
+    "description": "Demo no operativa: un boletín CAP de simulacro pasa a avisos en español, inglés y criollo haitiano, enviados (simulado) tras aprobarse. Pruebe la consola.",
     "canonical": "https://pp15-alertas-huracan.vercel.app/es/alertas-huracan/"
   }
 }

@@ -34,8 +34,8 @@ def ratio(a, b):
     return (la + 0.05) / (lb + 0.05)
 
 
-CLARO = {"texto": ["#f6f5f1", "#ffffff", "#ebe9e2"], "#4a5260": ["#f6f5f1", "#ffffff", "#ebe9e2"], "#1d4f91": ["#f6f5f1", "#ffffff", "#ebe9e2"],
-         "#a61b1b": ["#f6f5f1", "#ffffff"], "#1f6b3a": ["#f6f5f1", "#ffffff"], "#8a4b00": ["#f6f5f1", "#ffffff", "#ebe9e2"]}
+CLARO = {"texto": ["#f4f5f7", "#ffffff", "#e8eaee"], "#4a5260": ["#f4f5f7", "#ffffff", "#e8eaee"], "#1d4f91": ["#f4f5f7", "#ffffff", "#e8eaee"],
+         "#a61b1b": ["#f4f5f7", "#ffffff"], "#1f6b3a": ["#f4f5f7", "#ffffff"], "#8a4b00": ["#f4f5f7", "#ffffff", "#e8eaee"]}
 PARES = {f"claro {c} sobre {f}": ("#14181f" if c == "texto" else c, f) for c, fs in CLARO.items() for f in fs}
 PARES.update({"héroe texto": ("#eef2f8", "#0b1526"), "héroe texto tarjeta": ("#eef2f8", "#12213a"), "héroe apagado": ("#bfcbdc", "#0b1526"),
               "héroe apagado tarjeta": ("#bfcbdc", "#12213a"), "héroe acento": ("#ff8a3d", "#0b1526"), "héroe acento tarjeta": ("#ff8a3d", "#12213a"),
